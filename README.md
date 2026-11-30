@@ -103,6 +103,8 @@
 <img src="https://www.google.com/s2/favicons?domain=mixkit.co&amp;sz=32" width="16" height="16" alt="" /> Mixkit https://mixkit.co/  
 <img src="https://www.google.com/s2/favicons?domain=storyset.com&amp;sz=32" width="16" height="16" alt="" /> Storyset https://storyset.com/  
 <img src="https://www.google.com/s2/favicons?domain=kenney.nl&amp;sz=32" width="16" height="16" alt="" /> Kenney https://kenney.nl/  
+<img src="https://www.google.com/s2/favicons?domain=shaderfrog.com&amp;sz=32" width="16" height="16" alt="" /> ShaderFrog https://shaderfrog.com/  
+<img src="https://www.google.com/s2/favicons?domain=typeart.mitpit.com&amp;sz=32" width="16" height="16" alt="" /> TypeArt https://typeart.mitpit.com/  
 
 ## ICONS & FONTS
 
@@ -143,6 +145,7 @@
 <img src="https://www.google.com/s2/favicons?domain=linux.do&amp;sz=32" width="16" height="16" alt="" /> Linux DO https://linux.do/latest  
 <img src="https://www.google.com/s2/favicons?domain=v2ex.com&amp;sz=32" width="16" height="16" alt="" /> V2EX https://v2ex.com/  
 <img src="https://www.google.com/s2/favicons?domain=a16z.com&amp;sz=32" width="16" height="16" alt="" /> a16z https://a16z.com/news-content/  
+<img src="https://www.google.com/s2/favicons?domain=amagi.dev&amp;sz=32" width="16" height="16" alt="" /> VFX-JS https://amagi.dev/vfx-js/  
 
 ## OPEN SOURCE
 
@@ -160,6 +163,10 @@
 <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Sing-box Script https://github.com/eooce/Sing-box  
 <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> CFY https://github.com/byJoey/cfy  
 <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> AkTools https://github.com/akile-network/aktools  
+<img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> herdr https://github.com/herdrdev/herdr  
+<img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Onlook https://github.com/onlook-dev/onlook  
+<img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Chili3D https://github.com/xiangechen/chili3d  
+<img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Craft https://github.com/diego3g/craft  
 
 ## UTILITIES
 
