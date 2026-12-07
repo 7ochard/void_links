@@ -67,5 +67,6 @@ jobs:
             --exclude 'rags\.cool' --exclude 'archivecg\.com' --exclude 'thetype\.com'
             --exclude 'feishu-cli\.com'
             --exclude 'gonzalorodriguez\.studio'
+            --exclude 'yesicon\.app' --exclude 'vps789\.com'
             README.md
           fail: true
