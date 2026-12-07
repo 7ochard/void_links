@@ -167,6 +167,11 @@
 <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Onlook https://github.com/onlook-dev/onlook  
 <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Chili3D https://github.com/xiangechen/chili3d  
 <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Craft https://github.com/diego3g/craft  
+<img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Hallmark https://github.com/Nutlope/hallmark  
+<img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Diagram Design https://github.com/cathrynlavery/diagram-design  
+<img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Antidraw https://github.com/AntidrawHQ/antidraw  
+<img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> OpenPencil https://github.com/open-pencil/open-pencil  
+<img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Dreamverse Harness https://github.com/fastvideo-project/dreamverse-harness  
 
 ## UTILITIES
 
