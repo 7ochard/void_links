@@ -172,6 +172,10 @@
 <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Antidraw https://github.com/AntidrawHQ/antidraw  
 <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> OpenPencil https://github.com/open-pencil/open-pencil  
 <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> Dreamverse Harness https://github.com/fastvideo-project/dreamverse-harness  
+<img src="https://www.google.com/s2/favicons?domain=doop.design&amp;sz=32" width="16" height="16" alt="" /> Doop https://doop.design/  
+<img src="https://www.google.com/s2/favicons?domain=open.solomotion.app&amp;sz=32" width="16" height="16" alt="" /> SoloMotion https://open.solomotion.app/  
+<img src="https://www.google.com/s2/favicons?domain=openprogram.io&amp;sz=32" width="16" height="16" alt="" /> OpenProgram https://openprogram.io/  
+<img src="https://www.google.com/s2/favicons?domain=agentrun.ai&amp;sz=32" width="16" height="16" alt="" /> AgentRun https://agentrun.ai/  
 
 ## UTILITIES
 
