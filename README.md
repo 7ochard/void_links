@@ -105,6 +105,7 @@
 <img src="https://www.google.com/s2/favicons?domain=kenney.nl&amp;sz=32" width="16" height="16" alt="" /> Kenney https://kenney.nl/  
 <img src="https://www.google.com/s2/favicons?domain=shaderfrog.com&amp;sz=32" width="16" height="16" alt="" /> ShaderFrog https://shaderfrog.com/  
 <img src="https://www.google.com/s2/favicons?domain=typeart.mitpit.com&amp;sz=32" width="16" height="16" alt="" /> TypeArt https://typeart.mitpit.com/  
+<img src="https://www.google.com/s2/favicons?domain=superglass.dev&amp;sz=32" width="16" height="16" alt="" /> Superglass https://superglass.dev/  
 
 ## ICONS & FONTS
 
@@ -176,6 +177,8 @@
 <img src="https://www.google.com/s2/favicons?domain=open.solomotion.app&amp;sz=32" width="16" height="16" alt="" /> SoloMotion https://open.solomotion.app/  
 <img src="https://www.google.com/s2/favicons?domain=openprogram.io&amp;sz=32" width="16" height="16" alt="" /> OpenProgram https://openprogram.io/  
 <img src="https://www.google.com/s2/favicons?domain=agentrun.ai&amp;sz=32" width="16" height="16" alt="" /> AgentRun https://agentrun.ai/  
+<img src="https://www.google.com/s2/favicons?domain=mango.keivalya.com&amp;sz=32" width="16" height="16" alt="" /> Mango https://mango.keivalya.com/  
+<img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=32" width="16" height="16" alt="" /> TasteLab https://github.com/PostHog/tastelab  
 
 ## UTILITIES
 
