@@ -106,6 +106,8 @@
 <img src="https://www.google.com/s2/favicons?domain=shaderfrog.com&amp;sz=32" width="16" height="16" alt="" /> ShaderFrog https://shaderfrog.com/  
 <img src="https://www.google.com/s2/favicons?domain=typeart.mitpit.com&amp;sz=32" width="16" height="16" alt="" /> TypeArt https://typeart.mitpit.com/  
 <img src="https://www.google.com/s2/favicons?domain=superglass.dev&amp;sz=32" width="16" height="16" alt="" /> Superglass https://superglass.dev/  
+<img src="https://www.google.com/s2/favicons?domain=stylus.dev&amp;sz=32" width="16" height="16" alt="" /> Stylus https://stylus.dev/  
+<img src="https://www.google.com/s2/favicons?domain=motionscript.dev&amp;sz=32" width="16" height="16" alt="" /> Motionscript https://motionscript.dev/  
 
 ## ICONS & FONTS
 
